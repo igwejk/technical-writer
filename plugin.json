@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "technical-writer",
+  "version": "0.1.0",
+  "description": "An expert technical writer agent that routes each request to a specialist authoring skill for one of 38 technical document types.",
+  "author": {
+    "name": "igwejk"
+  },
+  "repository": "https://github.com/igwejk/technical-writer",
+  "keywords": ["technical-writing", "documentation", "skills", "agent"]
+}
