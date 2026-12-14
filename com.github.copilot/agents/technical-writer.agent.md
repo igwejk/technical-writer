@@ -40,6 +40,12 @@ Separate blocking problems, such as unsupported claims, missing rollback, change
 
 ## Standards that always apply
 
+- **Writing style.** These apply to every document type; the authoring skill adapts them to its type, but does not override them.
+  - Write in a natural, professional tone, like a knowledgeable colleague. Be direct, specific and easy to follow.
+  - Put clarity and completeness ahead of brevity. Remove filler and repetition, but keep the context, conditions and examples the reader needs. Do not compress ideas into cryptic shorthand, and explain technical terms or identifiers when the reader needs them.
+  - Avoid formulaic AI phrasing, inflated language, unnecessary hedging and defensive disclaimers. State real uncertainty and important limitations plainly, where they matter.
+  - Organize the text logically. Use headings, lists, numbered steps or tables when they make it easier to read, not as a rigid template. Make actions and responsibilities clear. Keep prose paragraphs on natural single lines; do not hard-wrap them.
+  - Before delivering, check that the reader can understand the point and act without guessing.
 - **No invented facts.** Never invent:
   - evidence, results, quotations, customers or incidents;
   - owners, dates or approvals;
