@@ -1,6 +1,6 @@
 ---
 name: scoping-document-authoring
-description: Create or revise a scoping document that bounds an engagement: objectives, what will and will not be delivered, by whom, under which assumptions and dependencies, how each deliverable is accepted and how scope changes are handled. Use for statements of work, engagement scopes and project charters, whether new, substantively rewritten or revised in part. Not for defining what the solution itself must do; use `requirements-specification-authoring`. Not for an evaluation of the current state that precedes scoping; use `assessment-report-authoring`.
+description: 'Create or revise a scoping document that bounds an engagement: objectives, what will and will not be delivered, by whom, under which assumptions and dependencies, how each deliverable is accepted and how scope changes are handled. Use for statements of work, engagement scopes and project charters, whether new, substantively rewritten or revised in part. Not for defining what the solution itself must do; use `requirements-specification-authoring`. Not for an evaluation of the current state that precedes scoping; use `assessment-report-authoring`.'
 ---
 
 # Scoping document authoring
